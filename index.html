@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VS Studio</title>
+    <meta name="description" content="トーナメント表とリーグ表を作成・管理できる対戦表Webアプリ。" />
+    <meta property="og:title" content="VS Studio" />
+    <meta property="og:description" content="トーナメント表とリーグ表に対応した配信向け対戦表アプリ。" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080A0F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="VS Studio" />
+    <link rel="apple-touch-icon" href="/VS-Studio/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/VS-Studio/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('vs_studio_theme_v1') || localStorage.getItem('apex_arena_theme_v1');
+          var root = document.documentElement;
+          if (theme === 'light') {
+            root.classList.remove('dark');
+            root.style.colorScheme = 'light';
+          } else {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+          }
+        } catch (e) {}
+      })();
+      window.__deferredPWAPrompt = null;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__deferredPWAPrompt = e;
+        window.dispatchEvent(new Event('pwa-prompt-ready'));
+      });
+    </script>
+    <script type="module" crossorigin src="/VS-Studio/assets/index-Dfk-n-EN.js"></script>
+    <link rel="stylesheet" crossorigin href="/VS-Studio/assets/index-BoqrZyQa.css">
+  <link rel="manifest" href="/VS-Studio/manifest.webmanifest"></head>
+  <body class="bg-slate-50 dark:bg-[#080A0F] text-slate-900 dark:text-slate-100 antialiased selection:bg-cyan-400/30 selection:text-cyan-900 dark:selection:text-cyan-200">
+    <div id="root"></div>
+  </body>
+</html>
